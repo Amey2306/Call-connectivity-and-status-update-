@@ -1,0 +1,6 @@
+{
+  "name": "Pune Lead Funnel & Deadlock Analysis",
+  "description": "Executive lead analysis dashboard tracking total enquiries, contacted vs. not contacted ratios, post-call dispositions, and funnel deadlocks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
